@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "886043728751",
+    "firebase_url": "https://nayok-420-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nayok-420",
+    "storage_bucket": "nayok-420.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886043728751:android:22a12be18d96f675dc669a",
+        "android_client_info": {
+          "package_name": "com.tufancoder.modernayok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6P_aF_CY9TstamWVbK9GsnKpShUnm2Y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886043728751:android:6ce4294b300babb1dc669a",
+        "android_client_info": {
+          "package_name": "com.tufancoder.nayok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6P_aF_CY9TstamWVbK9GsnKpShUnm2Y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

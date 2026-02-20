@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/feed"
+        android:icon="@drawable/ic_feed"
+        android:title="News" />
+
+    <item
+        android:id="@+id/shoheed"
+        android:icon="@drawable/sohid"
+        android:title="Martyr" />
+
+    <item
+        android:id="@+id/fab"
+        android:enabled="false"
+        android:title="" />
+
+    <item
+        android:id="@+id/injuree"
+        android:icon="@drawable/injury"
+        android:title="Injury" />
+
+    <item
+        android:id="@+id/account"
+        android:icon="@drawable/ic_account"
+        android:title="Account" />
+
+</menu>
